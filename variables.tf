@@ -90,7 +90,7 @@ variable "vpc_peering_tags" {
   
 }
 
-variable "is_vpc_required" {
+variable "is_vpc_peering_required" {
     type  = bool
     default = true
   
